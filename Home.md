@@ -2,28 +2,29 @@ Welcome to the clipper wiki!
 
 ## Specification Schema
 
-### Clipper object
+### Root Object and Command
 
-| Field Name | Type |
-|------------|------|
-| name       |string|
-| version    |string|
-| usage      |string|
-| action|string|
-|flags|[Flag Object]|
-|commands|[Command Object]|
+| Field Name | Type | Additional info    |
+|------------|------|--------------------|
+| name       |string| Required & CamelCase
+| use        |string| Required & Lower case
+| short      |string| Optional
+| long       |string| Optional
+| runnable   |bool  | Optional - default false - indicates new interface method to implement
+|flags|[Flag Object]| Optional
+|commands|[Command Object]| Optional
 
 
 ### Flag object
 
-| Field Name | Type |
-|------------|------|
-| name       |string|
-| value      |string|
-| type       |string|
-| usage      |string|
-| aliases    |[string]|
-| envVars    |[string]|
+| Field Name | Type | Additional info    |
+|------------|------|--------------------|
+| name       |string| Required & Lower case
+| value      |string| Required
+| type       |string| Required - possible string values int64,int64Slice,bool,string
+| usage      |string| Required usage of the flag
+| shorthand  |string| Optional
+| persistent |bool  | Optional - default false
 
 ### Command object
 
