@@ -6,7 +6,7 @@ Welcome to the clipper wiki!
 
 | Field Name | Type | Additional info    |
 |------------|------|--------------------|
-| name       |string| Required & CamelCase
+| name       |string| Required & CamelCase - Used as command unique identifier 
 | use        |string| Required & Lower case
 | short      |string| Optional
 | long       |string| Optional
